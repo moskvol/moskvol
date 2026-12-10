@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Вайбкод наше все"></picture>
 
-<a href="https://github.com/clyandibybyer/clyandibybyer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-clyandibybyer-dark.svg"><img src="assets/project-clyandibybyer-light.svg" width="49%" alt="clyandibybyer"></picture></a>
+<a href="https://github.com/moskvol/steamforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-steamforge-dark.svg"><img src="assets/project-steamforge-light.svg" width="49%" alt="steamforge"></picture></a>&nbsp;<a href="https://github.com/moskvol/flow-vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-flow-vpn-dark.svg"><img src="assets/project-flow-vpn-light.svg" width="49%" alt="flow-vpn"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Активность на GitHub"></picture>
 
